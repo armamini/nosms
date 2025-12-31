@@ -1,0 +1,41 @@
+{
+  "name": "nosms",
+  "version": "1.0.0",
+  "description": "Encode text to emojis for safe SMS transmission",
+  "main": "bin/cli.js",
+  "bin": {
+    "nosms": "./bin/cli.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "emoji",
+    "encoding",
+    "sms",
+    "vpn",
+    "privacy",
+    "typescript",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "clipboardy": "^2.3.0",
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
