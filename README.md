@@ -1,3 +1,5 @@
+
+
 # nosms 🔐➡️😀
 
 Text to Emoji Encoder CLI - Convert any text to emojis and back.
@@ -11,6 +13,8 @@ npx nosms "your-secret-text"
 # Decode
 npx nosms -d "💜🔸💻🔸💙🔸💜🔸"
 ```
+
+**Requires Node.js >= 14.0.0**
 
 ---
 
